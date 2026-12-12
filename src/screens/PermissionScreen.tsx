@@ -12,7 +12,7 @@ export function PermissionScreen({ state, onRetry }: Props) {
   const message =
     state === 'services-off'
       ? 'Location services are turned off. Turn them on so the compass can find you.'
-      : 'Bussola needs your location to point toward your destination.';
+      : 'Thataway needs your location to point toward your destination.';
 
   return (
     <View style={styles.container}>

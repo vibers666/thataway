@@ -12,7 +12,7 @@ import type { Destination } from './geocoding';
  */
 export const PHOTON_BASE_URL = 'https://photon.komoot.io';
 
-const USER_AGENT = 'Bussola/1.0 (Expo app)';
+const USER_AGENT = 'Thataway/1.0 (Expo app)';
 
 /**
  * Location bias tuning (see Photon's API docs). The defaults (zoom 12, scale 0.4) let
